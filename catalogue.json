@@ -17,6 +17,13 @@
       "description": "Écoute ta musique, organise tes playlists et partage tes sessions avec tes amis.",
       "icone": "https://raw.githubusercontent.com/RayanBHS/rayan-store-catalogue/main/icones/jamal.png",
       "source": { "type": "release", "depot": "RayanBHS/jamel-releases", "comparer": "code" }
+    },
+    {
+      "id": "com.example.cardex",
+      "nom": "Cardex",
+      "description": "Photographie les voitures que tu croises, identifie les modèles et retrouve ta collection sur la carte.",
+      "icone": "https://raw.githubusercontent.com/RayanBHS/rayan-store-catalogue/main/icones/cardex.png",
+      "source": { "type": "release", "depot": "RayanBHS/Cardex", "comparer": "nom" }
     }
   ]
 }
