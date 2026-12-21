@@ -1,0 +1,22 @@
+{
+  "applis": [
+    {
+      "id": "com.animelink.app",
+      "nom": "Animelink",
+      "description": "Regarde tes animés, lis tes mangas et retrouve ta progression sur tous tes appareils.",
+      "icone": "https://raw.githubusercontent.com/RayanBHS/rayan-store-catalogue/main/icones/animelink.png",
+      "source": {
+        "type": "manifeste",
+        "url": "https://github.com/RayanBHS/animelink-versions/releases/latest/download/version.json",
+        "cle": "animelink"
+      }
+    },
+    {
+      "id": "com.jamel.music",
+      "nom": "Jamal",
+      "description": "Écoute ta musique, organise tes playlists et partage tes sessions avec tes amis.",
+      "icone": "https://raw.githubusercontent.com/RayanBHS/rayan-store-catalogue/main/icones/jamal.png",
+      "source": { "type": "release", "depot": "RayanBHS/jamel-releases", "comparer": "code" }
+    }
+  ]
+}
